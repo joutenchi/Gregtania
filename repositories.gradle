@@ -1,0 +1,37 @@
+// Add any additional repositories for your dependencies here.
+
+repositories {
+    mavenCentral()
+    maven {
+        url 'https://jitpack.io'
+        content {
+            includeGroup 'com.github.Nxer'
+        }
+    }
+    maven {
+        name = "forge"
+        url = "http://files.minecraftforge.net/maven"
+    }
+    maven {
+        name = "sonatype"
+        url = "https://oss.sonatype.org/content/repositories/snapshots/"
+    }
+    maven {
+        url "https://cursemaven.com"
+        content {
+            includeGroup "curse.maven"
+        }
+    }
+    maven {
+        name = "GTNH Maven"
+        url = "https://nexus.gtnewhorizons.com/repository/public/"
+    }
+    maven {
+        name = "codechicken"
+        url = "http://chickenbones.net/maven"
+    }
+    maven {
+        name = "mobiusstrip"
+        url = "http://mobiusstrip.eu/maven/"
+    }
+}
